@@ -7,7 +7,7 @@
 * 中间件  
 redis  memcache codis twemproxy  
 activemq rabbitmq rocketmq kafka  
-elasticsearch solr
+elasticsearch solr  
 fastdfs  
 
 * 基础设施  
