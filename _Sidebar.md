@@ -2,13 +2,13 @@
 
 * 服务
 
-* 框架
+* 框架  
 springmvc spring mybatis
 
 * 中间件  
 mycat  
-redis  memcache codis twemproxy  
-activemq rabbitmq rocketmq kafka  
+redis  memcache twemproxy  
+activemq rabbitmq kafka  
 elasticsearch solr  
 fastdfs  
 
