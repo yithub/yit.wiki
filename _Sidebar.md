@@ -14,7 +14,7 @@ fastdfs
 
 
 * 基础设施  
-linux mysql  
+主机 网络 存储 负载均衡  
 
 
 * 测试
