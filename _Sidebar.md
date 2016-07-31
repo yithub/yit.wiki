@@ -5,9 +5,14 @@
 * 框架
 
 * 中间件  
-redis  
+redis  memcache codis twemproxy  
+activemq rabbitmq rocketmq kafka  
+elasticsearch solr
+fastdfs  
 
-* 基础设施
+* 基础设施  
+linux mysql  
+
 
 * 测试
 
