@@ -3,12 +3,15 @@
 * 服务
 
 * 框架
+springmvc spring mybatis
 
 * 中间件  
+mycat  
 redis  memcache codis twemproxy  
 activemq rabbitmq rocketmq kafka  
 elasticsearch solr  
 fastdfs  
+
 
 * 基础设施  
 linux mysql  
